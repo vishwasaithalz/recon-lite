@@ -37,6 +37,12 @@
 
 <p align="center"><a href="#-what-it-checks">Features</a> · <a href="#-quick-start">Quick start</a> · <a href="#-example-input">Example</a> · <a href="#-scope--safety">Safety</a></p>
 
+## At a glance
+
+**Use case:** Paste or provide an HTTP response-header block and review common browser security controls. [Try the public demo](https://recon-lite.vercel.app/) or run the offline CLI on the included sample.
+
+**Try it:** `py -3 -m recon_lite samples/headers-example.txt` after cloning this repository. The review is educational; it does not scan a website or prove it is secure.
+
 ## 🛰️ What it checks
 
 Recon Lite reads a response-header block or JSON header map that you provide. It produces an educational review of common browser security controls.
